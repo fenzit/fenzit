@@ -11,13 +11,13 @@
 
 ## 01 — 𝒂𝒃𝒐𝒖𝒕
 
-<img align="right" src="./обо%20мне.gif" width="220" alt="Bocchi">
+<img align="right" src="./обо%20мне.gif" width="340" alt="Bocchi">
 
 - Software Engineering student
 - Backend developer — Python & Go
 - Based in Almaty, Kazakhstan
 - Arch Linux user for 2 years
-- Currently exploring Machine Learning & PyTorch
+- Currently learning ML & PyTorch
 - Anime, games, music, sports & films
 - 3rd place at ITFest 2025 — ZeroHub
 
@@ -28,11 +28,11 @@
 
 <div align="center">
 
-#### Languages
+### Languages
 
 <img src="https://skillicons.dev/icons?i=python,go,js,ts&theme=dark" alt="Languages">
 
-#### Backend
+### Backend
 
 <img src="https://skillicons.dev/icons?i=django,fastapi&theme=dark" alt="Backend">
 
@@ -40,7 +40,7 @@
 
 <code>Gin</code> · <code>SQLAlchemy</code> · <code>pgx</code> · <code>Zap</code>
 
-#### Databases & Messaging
+### Databases & Messaging
 
 <img src="https://skillicons.dev/icons?i=postgres,redis,rabbitmq,kafka&theme=dark" alt="Databases and messaging">
 
@@ -48,7 +48,7 @@
 
 <code>SQL</code> · <code>Celery</code>
 
-#### Infrastructure
+### Infrastructure
 
 <img src="https://skillicons.dev/icons?i=arch,linux,docker,nginx,git&theme=dark" alt="Infrastructure">
 
@@ -56,33 +56,32 @@
 
 <code>Deployment</code>
 
-</div>
+<br><br>
 
-<br>
+<img src="./стек.gif" width="400" alt="Bocchi">
 
-<img align="left" src="./стек.gif" width="220" alt="Bocchi">
-
-<div align="center">
-
-#### Machine Learning
+### Machine Learning
 
 <img src="https://skillicons.dev/icons?i=sklearn,pytorch&theme=dark" alt="Machine Learning">
 
 <br><br>
 
-<sub>Currently exploring ML and moving from scikit-learn to PyTorch.</sub>
+<sub>Currently exploring machine learning and moving from scikit-learn to PyTorch.</sub>
 
 </div>
 
-<br clear="all">
 <br>
 
 ## 03 — 𝒐𝒏 𝒓𝒆𝒑𝒆𝒂𝒕
 
 <div align="center">
-  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31pugllzbewtyd5a3udcacntcuca&count=3&avatar=0&unique=1&explicit=0&bg_color=0d1117&text_color=e6edf3&artist_color=c4a7b4&meta_color=8b949e&accent_color=e9a4b8&v=2" width="400" alt="Spotify recently played">
-  <br><br>
-  <img src="./музыка.gif" width="260" alt="Bocchi listening to music">
+
+<img src="./музыка.gif" width="500" alt="Bocchi listening to music">
+
+<br><br>
+
+<img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31pugllzbewtyd5a3udcacntcuca&count=3&width=500&avatar=0&unique=1&explicit=0&bg_color=0d1117&text_color=e6edf3&artist_color=c4a7b4&meta_color=8b949e&accent_color=e9a4b8&v=3" width="500" alt="Spotify recently played">
+
 </div>
 
 <br>
@@ -91,7 +90,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=fenzit&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=e9a4b8&icon_color=e9a4b8&text_color=f5dce4&rank_icon=github" width="440" alt="GitHub Stats">
+<img src="https://github-readme-stats.vercel.app/api?username=fenzit&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=e9a4b8&icon_color=e9a4b8&text_color=f5dce4&rank_icon=github" width="500" alt="GitHub Stats">
 
 <br><br>
 
