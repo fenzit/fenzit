@@ -44,10 +44,13 @@
 
 `Fastify` · `Drizzle ORM` · `Telegram Bot API` · `LLM Integration`
 
-### Recognition
+### Recognition & Credentials
 
-- **Letter of Appreciation** — recognized for technical contributions, code quality and architectural solutions.
-- **Letter of Recommendation** — recommended for Junior / Middle Software Engineer positions.
+[![Letter of Appreciation](https://img.shields.io/badge/Letter_of_Appreciation-E9A4B8?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./appreciation.pdf)
+[![Letter of Recommendation](https://img.shields.io/badge/Letter_of_Recommendation-C4A7B4?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./recommendation.pdf)
+
+- Recognized for technical contributions, code quality and architectural solutions.
+- Recommended for Junior / Middle Software Engineer positions.
 
 <br>
 
