@@ -24,7 +24,34 @@
 <br clear="all">
 <br>
 
-## 02 — 𝒔𝒕𝒂𝒄𝒌
+## 02 — 𝒆𝒙𝒑𝒆𝒓𝒊𝒆𝒏𝒄𝒆
+
+### xVenture — AI Startify Ecosystem
+
+**Software Engineer Intern / Full-Stack Developer**
+
+`Aug 2026 — Sep 2026` · `Internship`
+
+- Contributed to the development of a microservices-based platform.
+- Designed and implemented an automated Notification Engine, including message queues, activity triggers and Telegram Bot API integration.
+- Worked on database schema design, migrations and transaction optimization.
+- Contributed to LLM integrations and AI-powered content generation.
+- Developed API unit tests and worked with Docker and GitLab CI/CD.
+
+**Technologies used**
+
+<img src="https://skillicons.dev/icons?i=ts,nodejs,nextjs,react,postgres,sqlite,docker,gitlab&theme=dark&perline=8" alt="Technologies">
+
+`Fastify` · `Drizzle ORM` · `Telegram Bot API` · `LLM Integration`
+
+### Recognition
+
+- **Letter of Appreciation** — recognized for technical contributions, code quality and architectural solutions.
+- **Letter of Recommendation** — recommended for Junior / Middle Software Engineer positions.
+
+<br>
+
+## 03 — 𝒔𝒕𝒂𝒄𝒌
 
 <div align="center">
 
@@ -72,7 +99,7 @@
 
 <br>
 
-## 03 — 𝒐𝒏 𝒓𝒆𝒑𝒆𝒂𝒕
+## 04 — 𝒐𝒏 𝒓𝒆𝒑𝒆𝒂𝒕
 
 <div align="center">
 
@@ -86,7 +113,7 @@
 
 <br>
 
-## 04 — 𝒂𝒄𝒕𝒊𝒗𝒊𝒕𝒚
+## 05 — 𝒂𝒄𝒕𝒊𝒗𝒊𝒕𝒚
 
 <div align="center">
 
