@@ -122,13 +122,11 @@
 
 <img src="https://github-readme-stats.vercel.app/api?username=fenzit&show_icons=true&hide_border=true&hide_title=true&bg_color=00000000&title_color=e9a4b8&icon_color=e9a4b8&text_color=f5dce4&rank_icon=github" width="500" alt="GitHub Stats">
 
-<br><br>
+<br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fenzit&bg_color=0d1117&color=e9a4b8&line=e9a4b8&point=f5dce4&hide_border=true&hide_title=true&area=true&area_color=382633" width="100%" alt="Contribution activity">
+<img src="https://raw.githubusercontent.com/fenzit/fenzit/output/snake.svg" width="100%" alt="Contribution snake">
 
 </div>
-
-<br>
 
 ---
 
